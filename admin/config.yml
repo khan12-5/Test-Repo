@@ -1,0 +1,38 @@
+backend:
+  name: github
+  repo: khan12-5/Test-Repo
+  branch: main
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: hero_section
+    label: Hero Section
+    files:
+      - name: hero
+        label: Hero
+        file: _data/en.json
+        fields:
+          - name: hero
+            label: Hero
+            widget: object
+            fields:
+              - name: heading
+                label: Heading
+                widget: string
+
+  - name: footer_section
+    label: Footer Section
+    files:
+      - name: footer
+        label: Footer
+        file: _data/en.json
+        fields:
+          - name: footer
+            label: Footer
+            widget: object
+            fields:
+              - name: text
+                label: Text
+                widget: string
