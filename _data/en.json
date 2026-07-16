@@ -1,6 +1,31 @@
 {
-  "hero": {
-    "heading": "Original hero heading - Repro Test 2"
+  "en": {
+    "hero": {
+      "award": "Test Award",
+      "eyebrow": "Test Eyebrow",
+      "h1": "Test Heading",
+      "sub": "Test Subtitle",
+      "btn_fill": "Test Button Fill",
+      "btn_outline": "Test Button Outline",
+      "scroll_text": "Test Scroll Text",
+      "tags": [
+        "tag1",
+        "tag2",
+        "tag3"
+      ],
+      "slides": [
+        {
+          "img": "/uploads/test-image.jpg",
+          "label": "Test Label 1",
+          "label_jp": "Test Label JP 1"
+        },
+        {
+          "img": "/uploads/test-image2.jpg",
+          "label": "Test Label 2",
+          "label_jp": "Test Label JP 2"
+        }
+      ]
+    }
   },
   "footer": {
     "text": "Original footer text"

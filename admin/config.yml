@@ -10,17 +10,38 @@ collections:
   - name: hero_section
     label: Hero Section
     files:
-      - name: hero
-        label: Hero
+      - name: hero_en
+        label: EN
         file: _data/en.json
         fields:
-          - name: hero
-            label: Hero
+          - name: en
+            label: Data
             widget: object
             fields:
-              - name: heading
-                label: Heading
-                widget: string
+              - name: hero
+                label: Content
+                widget: object
+                fields:
+                - { label: "Award", name: "award", widget: "string" }
+                - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+                - { label: "H1", name: "h1", widget: "string" }
+                - { label: "Sub", name: "sub", widget: "string" }
+                - { label: "Btn Fill", name: "btn_fill", widget: "string" }
+                - { label: "Btn Outline", name: "btn_outline", widget: "string" }
+                - { label: "Scroll Text", name: "scroll_text", widget: "string" }
+                - name: "tags"
+                  label: "Tags"
+                  widget: "list"
+                  collapsed: true
+                  field: { label: "Tags", widget: "string" }
+                - name: "slides"
+                  label: "Slides"
+                  widget: "list"
+                  collapsed: true
+                  fields:
+                    - { label: "Img", name: "img", widget: "image" }
+                    - { label: "Label", name: "label", widget: "string" }
+                    - { label: "Label Jp", name: "label_jp", widget: "string" }
 
   - name: footer_section
     label: Footer Section
